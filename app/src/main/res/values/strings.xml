@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Soccer Team Manager</string>
+    <string name="team_name_hint">Team Name</string>
+    <string name="postal_code_hint">Team Postal Code</string>
+    <string name="btn_maps">Open in Google Maps</string>
+    <string name="btn_submit">Submit</string>
+    <string name="select_logo">Select a new Logo</string>
+</resources>
